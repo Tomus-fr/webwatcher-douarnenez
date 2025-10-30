@@ -1,0 +1,12 @@
+import { initializeApp } from "firebase/app";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAAi-v2LsrYxtbecT_WcVOIhxKOT_sOZ0w",
+  authDomain: "webwatcher-douarnenez.firebaseapp.com",
+  projectId: "webwatcher-douarnenez",
+  storageBucket: "webwatcher-douarnenez.firebasestorage.app",
+  messagingSenderId: "1059651566929",
+  appId: "1:1059651566929:web:7201a8a398a3c2ee702770"
+};
+
+export const app = initializeApp(firebaseConfig);

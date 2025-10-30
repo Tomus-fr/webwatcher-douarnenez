@@ -1,0 +1,10 @@
+services:
+  - type: worker
+    name: webwatcher-douarnenez
+    env: python
+    plan: free
+    buildCommand: ""
+    startCommand: python carburant_watch_api.py
+    envVars:
+      - key: EXPO_PUSH_TOKEN
+        value: "ExponentPushToken[ZYNcU8Mjtm0GSaPNv2C9Tj]"
